@@ -1,91 +1,186 @@
 {
-  "source": "openalex",
-  "name": "Ningfeng Que",
-  "citedby": 110,
-  "hindex": 4,
-  "i10index": 3,
+  "source": "google_scholar",
+  "scholar_id": "GgnNtaMAAAAJ",
+  "name": "Anbang Zhang",
+  "citedby": 207,
+  "hindex": 6,
+  "i10index": 5,
   "publications": {
-    "adfm.202527525": {
+    "GgnNtaMAAAAJ:9yKSN-GCB0IC": {
       "bib": {
-        "title": "Advances in Hydrogel‐Based Electronic Skins: From Material Design to Multifunctional Applications",
-        "pub_year": "2025",
-        "citation": ""
+        "title": "Semantic importance-aware communications with semantic correction using large language models",
+        "pub_year": "2025"
+      },
+      "num_citations": 79
+    },
+    "GgnNtaMAAAAJ:zYLM7Y9cAGgC": {
+      "bib": {
+        "title": "Semantic-enabled 6G communication: A Task-oriented and Privacy-preserving Perspective",
+        "pub_year": "2025"
       },
       "num_citations": 42
     },
-    "j.compbiomed.2024.108463": {
+    "GgnNtaMAAAAJ:d1gkVwhDpl0C": {
       "bib": {
-        "title": "DesTrans: A medical image fusion method based on Transformer and improved DenseNet",
-        "pub_year": "2024",
-        "citation": ""
+        "title": "On the Utility-Informativeness-Security Trade-off in Discrete Task-oriented Semantic Communication",
+        "pub_year": "2024"
       },
-      "num_citations": 36
+      "num_citations": 24
     },
-    "arxiv.2605.16104": {
+    "GgnNtaMAAAAJ:Se3iqnhoufwC": {
       "bib": {
-        "title": "StateXDiff: Cell State-Contextualized Multimodal Diffusion for Single-Cell Perturbation Prediction",
-        "pub_year": "2026",
-        "citation": ""
+        "title": "Towards 6G Native-AI Edge Networks: A Semantic-Aware and Agentic Intelligence Paradigm",
+        "pub_year": "2025"
       },
-      "num_citations": 2
+      "num_citations": 22
     },
-    "arxiv.2608.09391": {
+    "GgnNtaMAAAAJ:u5HHmVD_uO8C": {
       "bib": {
-        "title": "CoInS-Net: A Continuous Position-Aware Network for Joint Medical Image Interpolation and Segmentation",
-        "pub_year": "2026",
-        "citation": ""
+        "title": "Learning Multi-rate Task-oriented Communications over Symmetric Discrete Memoryless Channels",
+        "pub_year": "2024"
       },
-      "num_citations": 1
+      "num_citations": 10
     },
-    "ima.23161": {
+    "GgnNtaMAAAAJ:IjCSPb-OGe4C": {
       "bib": {
-        "title": "VTCNet: A Feature Fusion DL Model Based on CNN and ViT for the Classification of Cervical Cells",
-        "pub_year": "2024",
-        "citation": ""
+        "title": "Agent in the Sky: Intelligent Multi-agent Framework for Autonomous Haps Coordination and Real-world Event Adaptation",
+        "pub_year": "2025"
       },
-      "num_citations": 19
+      "num_citations": 9
     },
-    "978-3-032-04927-8_5": {
+    "GgnNtaMAAAAJ:roLk4NBRz8UC": {
       "bib": {
-        "title": "Adaptive Spatial Transcriptomics Interpolation via Cross-modal Cross-slice Modeling",
-        "pub_year": "2025",
-        "citation": ""
-      },
-      "num_citations": 5
-    },
-    "adb19a": {
-      "bib": {
-        "title": "MLAR-UNet: LDCT image denoising based on U-Net with multiple lightweight attention-based modules and residual reinforcement",
-        "pub_year": "2025",
-        "citation": ""
+        "title": "SC-Diffusion: Parameter Generation for Task-Oriented Semantic Communication Systems via Conditional Diffusion Model",
+        "pub_year": "2025"
       },
       "num_citations": 4
     },
-    "2025.12.23.696267": {
+    "GgnNtaMAAAAJ:M3ejUd6NZC8C": {
       "bib": {
-        "title": "Coordinated Enhancement of Molecular and Spatial Fidelity for Biological Inference in Spatial Transcriptomics",
-        "pub_year": "2025",
-        "citation": ""
+        "title": "Spectral Efficiency-Aware Codebook Design for Task-Oriented Semantic Communications",
+        "pub_year": "2026"
+      },
+      "num_citations": 3
+    },
+    "GgnNtaMAAAAJ:MXK_kJrjxJIC": {
+      "bib": {
+        "title": "No Vision, No Wearables: 5G-based 2D Human Pose Recognition with Integrated Sensing and Communications",
+        "pub_year": "2025"
+      },
+      "num_citations": 3
+    },
+    "GgnNtaMAAAAJ:qjMakFHDy7sC": {
+      "bib": {
+        "title": "Private Federated Learning with Dynamic Power Control via Non-coherent Over-the-Air Computation",
+        "pub_year": "2023"
+      },
+      "num_citations": 3
+    },
+    "GgnNtaMAAAAJ:4DMP91E08xMC": {
+      "bib": {
+        "title": "Less signals, more understanding: Channel-Capacity codebook design for digital task-oriented semantic communication",
+        "pub_year": "2026"
+      },
+      "num_citations": 2
+    },
+    "GgnNtaMAAAAJ:UeHWp8X0CEIC": {
+      "bib": {
+        "title": "Few-Shot Adaptive Learning for Robust Task-Oriented Semantic Communication",
+        "pub_year": "2025"
+      },
+      "num_citations": 2
+    },
+    "GgnNtaMAAAAJ:3fE2CSJIrl8C": {
+      "bib": {
+        "title": "Towards a Theoretical Framework for Robust Node Deployment in Cooperative ISAC Networks",
+        "pub_year": "2026"
       },
       "num_citations": 1
     },
-    "2026.01.22.701166": {
+    "GgnNtaMAAAAJ:qxL8FJ1GzNcC": {
       "bib": {
-        "title": "Histology-aware Inference of Cell-cell Communication in Spatial Transcriptomics",
-        "pub_year": "2026",
-        "citation": ""
+        "title": "Empower Low-Altitude Economy: A Reliability-Aware Dynamic Weighting Allocation for Multi-modal UAV Beam Prediction",
+        "pub_year": "2026"
+      },
+      "num_citations": 1
+    },
+    "GgnNtaMAAAAJ:5nxA0vEk-isC": {
+      "bib": {
+        "title": "OptiVote: Non-Coherent FSO Over-the-Air Majority Vote for Communication-Efficient Distributed Federated Learning in Space Data Centers",
+        "pub_year": "2025"
+      },
+      "num_citations": 1
+    },
+    "GgnNtaMAAAAJ:kNdYIx-mwKoC": {
+      "bib": {
+        "title": "Securing Task-Oriented Semantic Communications: A Physical-Layer Solution",
+        "pub_year": "2025"
+      },
+      "num_citations": 1
+    },
+    "GgnNtaMAAAAJ:7PzlFSSx8tAC": {
+      "bib": {
+        "title": "DeReFT: Decoupling Language Model Representations Into Low-Dimensional Subspaces for Efficient Fine-Tuning",
+        "pub_year": "2026"
       },
       "num_citations": 0
     },
-    "351": {
+    "GgnNtaMAAAAJ:9ZlFYXVOiuMC": {
       "bib": {
-        "title": "Multi-scale Context-Aware Networks Based on Fragment Association for Human Activity Recognition",
-        "pub_year": "2024",
-        "citation": ""
+        "title": "Unifying Detection and Adaptation in Task-Free Continual Learning",
+        "pub_year": "2026"
       },
-      "num_citations": 7
+      "num_citations": 0
+    },
+    "GgnNtaMAAAAJ:dhFuZR0502QC": {
+      "bib": {
+        "title": "Structured Pose-Conditioned Flow Matching for Generative 5G CSI Augmentation",
+        "pub_year": "2026"
+      },
+      "num_citations": 0
+    },
+    "GgnNtaMAAAAJ:QIV2ME_5wuYC": {
+      "bib": {
+        "title": "GNN-Based Global CSI Reconstruction for Fronthaul-Limited Distributed MIMO Systems",
+        "pub_year": "2026"
+      },
+      "num_citations": 0
+    },
+    "GgnNtaMAAAAJ:mVmsd5A6BfQC": {
+      "bib": {
+        "title": "5G-Pose Real-Time Gaming Interaction",
+        "pub_year": "2026"
+      },
+      "num_citations": 0
+    },
+    "GgnNtaMAAAAJ:Wp0gIr-vW9MC": {
+      "bib": {
+        "title": "Generalized Signal Design for RF and Optical SWIPT in Space-Air-Ground Integrated Networks",
+        "pub_year": "2026"
+      },
+      "num_citations": 0
+    },
+    "GgnNtaMAAAAJ:KlAtU1dfN6UC": {
+      "bib": {
+        "title": "Task-Oriented Communications for Agentic IoT: An LLM-Driven QoS/Security Policy Generation via Dynamic Model Context Protocol",
+        "pub_year": "2025"
+      },
+      "num_citations": 0
+    },
+    "GgnNtaMAAAAJ:eQOLeE2rZwMC": {
+      "bib": {
+        "title": "Privacy-preserving Task-oriented Semantic Communication Method and System",
+        "pub_year": "2025"
+      },
+      "num_citations": 0
+    },
+    "GgnNtaMAAAAJ:2osOgNQ5qMEC": {
+      "bib": {
+        "title": "Dynamic Power Control Method and System for Resisting Multi-user Parameter Biased Aggregation in Federated Learning",
+        "pub_year": "2024"
+      },
+      "num_citations": 0
     }
   },
-  "updated": "2026-12-30T14:37:10Z",
-  "updated_display": "2026-12-30 14:37:10 UTC"
+  "updated": "2026-12-30T15:09:26Z"
 }
