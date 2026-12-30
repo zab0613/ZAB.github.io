@@ -9,7 +9,7 @@
 # 站点设置 —— 会用于浏览器标题、SEO 描述和侧边栏
 # ---------------------------------------------------------------------------
 title                    : "Anbang Zhang (张安邦)"
-description              : "My research focuses on generative models, federated learning, Token Communication, and multimodal learning."
+description              : "My research focuses on Generative Models, Multimodal Learning, Token Communication, and Federated Learning."
 # 改成你自己的 GitHub 仓库（格式：用户名/仓库名）。
 # 这一步很关键：Google Scholar 引用数据的自动更新靠这个值拼接数据地址。
 repository               : "zab0613/ZAB.github.io"
