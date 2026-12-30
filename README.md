@@ -5,7 +5,7 @@
 
 线上地址（部署后）：Ph.D. Student, HKUST Coding Group, HKUST.
 
-🌐 [Personal Homepage](https://zab0613.github.io/ZAB.github.io/)
+🌐 [Personal Homepage]([https://zab0613.github.io/ZAB.github.io/](https://zab0613.github.io/ZAB.github.io/))
 
 ---
 
