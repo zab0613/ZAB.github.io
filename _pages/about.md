@@ -32,7 +32,7 @@ Since June 2024, I have been a research intern at the **Research and Development
 My research interests include **Generative Models**, **Multimodal Learning**, **Token Communication**, and **Federated Learning**. 
 <!-- My total <a href="https://scholar.google.com/citations?user=GgnNtaMAAAAJ">Google Scholar citations: <strong><span id="total_cit">—</span></strong></a> are updated automatically every day. -->
 
-<a href="https://scholar.google.com/citations?user=GgnNtaMAAAAJ"><span style="background:#555;color:white;padding:4px 8px;border-radius:4px 0 0 4px;">🎓 citations</span><span id="scholar_badge" style="background:#9cf;color:#333;padding:4px 8px;border-radius:0 4px 4px 0;">—</span></a>
+<a href="https://scholar.google.com/citations?user=GgnNtaMAAAAJ" style="text-decoration:none !important; border-bottom:none !important; display:inline-flex;"><span style="background:#555;color:white;padding:4px 8px;border-radius:4px 0 0 4px;">🎓 citations</span><span id="scholar_badge" style="background:#9cf;color:#333;padding:4px 8px;border-radius:0 4px 4px 0;">—</span></a>
 
 I am always happy to discuss research and open to collaboration — feel free to reach out by email.
 
