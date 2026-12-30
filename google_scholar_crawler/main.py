@@ -300,31 +300,42 @@ def published_payload_source() -> str | None:
     return data.get("source")
 
 
-def main() -> int:
-    log("collecting citation data")
-    log("1/2 Google Scholar")
+# def main() -> int:
+#     log("collecting citation data")
+#     log("1/2 Google Scholar")
+#     data = from_google_scholar()
+
+#     # if data is None:
+#     #     log("2/2 OpenAlex (fallback)")
+#     #     data = from_openalex()
+#    if data is None:
+#     log("Google Scholar unavailable. Keeping previous data.")
+#     return 0
+
+#     if data is None:
+#         log("Both sources failed. Leaving previously published data untouched.")
+#         return 0
+
+#     if data["source"] == "openalex":
+#         previous = published_payload_source()
+#         if previous == "google_scholar":
+#             log(
+#                 "The published data came from Google Scholar and this run only "
+#                 "reached OpenAlex. Keeping the Scholar numbers rather than "
+#                 "downgrading them."
+#             )
+#             return 0
+    def main() -> int:
     data = from_google_scholar()
 
-    # if data is None:
-    #     log("2/2 OpenAlex (fallback)")
-    #     data = from_openalex()
-   if data is None:
-    log("Google Scholar unavailable. Keeping previous data.")
-    return 0
-
     if data is None:
-        log("Both sources failed. Leaving previously published data untouched.")
+        print("::warning::Google Scholar unavailable. No new data published.")
         return 0
 
-    if data["source"] == "openalex":
-        previous = published_payload_source()
-        if previous == "google_scholar":
-            log(
-                "The published data came from Google Scholar and this run only "
-                "reached OpenAlex. Keeping the Scholar numbers rather than "
-                "downgrading them."
-            )
-            return 0
+    if data.get("source") != "google_scholar" or data.get("name") != "Anbang Zhang":
+        log("Unexpected source or author. Skipping publication.")
+        return 1
+
 
     # ISO 8601 so the page can Date.parse() it reliably when deciding whether the
     # CDN handed back a stale cache. updated_display is only for the tooltip.
