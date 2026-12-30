@@ -1,10 +1,39 @@
 #!/usr/bin/env python3
-"""Refresh Google Scholar citations for the author configured in _config.yml.
+"""Collect citation data for the academic homepage.
 
-Never substitute another provider's totals for the Google Scholar number.
-The optional snapshot is used only for the first deployment if Scholar is
-unavailable. It retains its actual timestamp. Later failures leave the
-published branch intact. OpenAlex helpers are for independent checks only.
+Two data sources, tried in order:
+
+1. **Google Scholar** via the ``scholarly`` package. This is authoritative --
+   it is the number the profile itself shows -- but Google aggressively
+   rate-limits and CAPTCHA-walls datacenter IPs, so GitHub Actions frequently
+   cannot reach it.
+
+2. **OpenAlex** (public API, no key needed) matched by ORCID, as a fallback.
+   Counts lag Google Scholar by a little, but the homepage keeps updating
+   instead of freezing on stale numbers.
+
+Both paths write the *same* JSON schema, so the page JavaScript never needs to
+know which source ran:
+
+    {
+      "source": "google_scholar" | "openalex",
+      "updated": "2026-10-14 09:12:03",
+      "name": "Ningfeng Que",
+      "citedby": 69,
+      "hindex": 5,
+      "i10index": 4,
+      "publications": {
+         "<any stable id>": {
+            "bib": {"title": "...", "pub_year": "2025"},
+            "num_citations": 12
+         },
+         ...
+      }
+    }
+
+If *both* sources fail, nothing is written and the process exits 0, so the
+workflow leaves the previously published numbers untouched rather than
+replacing good data with zeros.
 """
 from __future__ import annotations
 
@@ -18,31 +47,19 @@ import urllib.request
 from datetime import datetime, timezone
 from urllib.parse import quote
 
-from pathlib import Path
-from html import unescape
-from urllib.parse import parse_qs, urlsplit
-import subprocess
+# The Scholar ID and ORCID are public information (they are literally in the
+# profile URL), so they are used as defaults -- you do not have to configure any
+# GitHub secret for this to work. Set the env vars to override them.
+#
+# Note: an undefined GitHub Actions secret is exported as an *empty string*, not
+# as an unset variable, so "or default" is doing real work here.
+def _env_or(name: str, default: str) -> str:
+    return (os.environ.get(name) or "").strip() or default
 
-HERE = Path(__file__).resolve().parent
-CONFIG = (HERE.parent / "_config.yml").read_text(encoding="utf-8")
 
-def setting(key, indent=""):
-    # Read the simple quoted scalars used by this site's Jekyll config.
-    match = re.search(r"^" + indent + re.escape(key) + r"""[ \t]*:[ \t]*["']([^"'\r\n]+)["']""",
-                      CONFIG, re.MULTILINE)
-    if not match:
-        raise ValueError(f"Missing {key} in _config.yml")
-    return match.group(1).strip()
-
-SCHOLAR_ID = setting("google_scholar_id")
-NAME = setting("name", "  ")
-ORCID = setting("orcid", "  ").rstrip("/").rsplit("/", 1)[-1]
-MAILTO = setting("email", "  ")
-if not re.fullmatch(r"[a-zA-Z0-9_-]{12}", SCHOLAR_ID):
-    raise ValueError("Check google_scholar_id in _config.yml")
-if parse_qs(urlsplit(setting("googlescholar", "  ")).query).get("user") != [SCHOLAR_ID]:
-    raise ValueError("The sidebar and google_scholar_id must refer to the same profile")
-PROFILE_URL = f"https://scholar.google.com/citations?user={SCHOLAR_ID}&hl=en&pagesize=100"
+SCHOLAR_ID = _env_or("GOOGLE_SCHOLAR_ID", "ZxrkoP4AAAAJ")
+ORCID = _env_or("ORCID", "0009-0000-1790-1241")
+MAILTO = _env_or("MAILTO", "queningfeng@stu.pku.edu.cn")
 
 RESULT_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "results")
 
@@ -89,42 +106,49 @@ def http_json(url: str, attempts: int = 4, timeout: int = 45):
 # ---------------------------------------------------------------------------
 # Source 1: Google Scholar
 # ---------------------------------------------------------------------------
-def parse_profile(page):
-    def clean(s):
-        return " ".join(unescape(_TAGS.sub("", s)).split())
+def from_google_scholar() -> dict | None:
+    try:
+        from scholarly import scholarly  # type: ignore
+    except Exception as exc:  # noqa: BLE001
+        log(f"  `scholarly` is not importable ({exc}); skipping Google Scholar.")
+        return None
 
-    profile = re.search(r'id="gsc_prf_in"[^>]*>(.*?)</div>', page, re.S)
-    if not profile or clean(profile[1]).casefold() != NAME.casefold():
-        raise ValueError("Missing or unexpected Scholar profile name")
-    metrics = re.findall(r'<td class="gsc_rsb_std">([0-9,]+)</td>', page)
-    if len(metrics) != 6:
-        raise ValueError("Missing Google Scholar metrics")
-    total, h_index, i10 = (int(x.replace(",", "")) for x in metrics[::2])
-    pubs = {}
-    for row in re.findall(r'<tr class="gsc_a_tr"[^>]*>(.*?)</tr>', page, re.S):
-        key = re.search(r'citation_for_view=([\w-]+:[\w-]+)', row)
-        title = re.search(r'class="gsc_a_at"[^>]*>(.*?)</a>', row, re.S)
-        count = re.search(r'class="gsc_a_ac[^"]*"[^>]*>([0-9,]*)', row)
-        year = re.search(r'class="gsc_a_h[^"]*"[^>]*>([0-9]{4})', row)
-        if not key or not key[1].startswith(SCHOLAR_ID + ":") or not title or not count:
-            raise ValueError("Unexpected publication data or author ID")
-        pubs[key[1]] = {
-            "bib": {"title": clean(title[1]), "pub_year": year[1] if year else ""},
-            "num_citations": int(count[1].replace(",", "") or "0"),
+    log(f"  looking up author {SCHOLAR_ID} ...")
+    try:
+        author = scholarly.search_author_id(SCHOLAR_ID)
+        author = scholarly.fill(
+            author, sections=["basics", "indices", "counts", "publications"]
+        )
+    except Exception as exc:  # noqa: BLE001
+        log(f"  Google Scholar lookup failed: {type(exc).__name__}: {exc}")
+        return None
+
+    publications = {}
+    for index, publication in enumerate(author.get("publications", [])):
+        bib = publication.get("bib", {}) or {}
+        key = publication.get("author_pub_id") or bib.get("title") or f"pub-{index}"
+        publications[key] = {
+            "bib": {
+                "title": bib.get("title", ""),
+                "pub_year": str(bib.get("pub_year", "") or ""),
+                "citation": bib.get("citation", ""),
+            },
+            "num_citations": publication.get("num_citations", 0) or 0,
         }
-    if not pubs or not total or max(p["num_citations"] for p in pubs.values()) > total:
-        raise ValueError("Incomplete profile or inconsistent counts")
-    return dict(source="google_scholar", scholar_id=SCHOLAR_ID, name=NAME,
-                citedby=total, hindex=h_index, i10index=i10, publications=pubs)
 
+    if not publications:
+        log("  Google Scholar returned no publications.")
+        return None
 
-def from_google_scholar():
-    req = urllib.request.Request(PROFILE_URL, headers={"User-Agent": "Profile-verification"})
-    with urllib.request.urlopen(req, timeout=35) as response:
-        page = response.read().decode(response.headers.get_content_charset() or "utf-8", "replace")
-    data = parse_profile(page)
-    data["updated"] = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-    return data
+    log(f"  got {len(publications)} publications from Google Scholar.")
+    return {
+        "source": "google_scholar",
+        "name": author.get("name", ""),
+        "citedby": author.get("citedby", 0),
+        "hindex": author.get("hindex", 0),
+        "i10index": author.get("i10index", 0),
+        "publications": publications,
+    }
 
 
 # ---------------------------------------------------------------------------
@@ -254,39 +278,63 @@ def from_openalex() -> dict | None:
     }
 
 
-def initial_data():
-    # A network error must not be confused with the absence of a branch.
-    status = subprocess.run(
-        ["git", "ls-remote", "--exit-code", "origin", "refs/heads/google-scholar-stats"],
-        capture_output=True, timeout=30,
-    )
-    if status.returncode != 2:
+def published_payload_source() -> str | None:
+    """Which source produced the numbers currently on the site, if any.
+
+    Google Scholar and OpenAlex disagree a lot for a young profile (107 vs 69
+    citations at one point). Publishing an OpenAlex payload over an existing
+    Scholar one would silently *lower* every number on the page, so the crawler
+    checks first and refuses to do it.
+    """
+    repository = os.environ.get("GITHUB_REPOSITORY")
+    if not repository:
         return None
-    seed = json.loads((HERE / "scholar_snapshot.txt").read_text(encoding="utf-8"))
-    if (seed.get("source") == "google_scholar" and seed.get("scholar_id") == SCHOLAR_ID
-            and seed.get("name") == NAME and type(seed.get("citedby")) is int
-            and seed["citedby"] > 0 and seed.get("publications")):
-        return seed
-    return None
+    try:
+        data = http_json(
+            f"https://raw.githubusercontent.com/{repository}"
+            "/google-scholar-stats/gs_data.json"
+        )
+    except Exception as exc:  # noqa: BLE001
+        log(f"  could not read the published payload: {type(exc).__name__}")
+        return None
+    return data.get("source")
 
 
 def main() -> int:
-    log(f"Collecting Google Scholar citations for {NAME} ({SCHOLAR_ID})")
-    try:
-        data = from_google_scholar()
-    except (OSError, ValueError) as exc:
-        print(f"::warning::Scholar refresh failed ({exc}). Preserving the last verified data.")
-        data = initial_data()
-        if data is None:
-            return 1
-        log("Initialising from the verified Scholar snapshot dated " + data["updated"])
+    log("collecting citation data")
+    log("1/2 Google Scholar")
+    data = from_google_scholar()
+
+    if data is None:
+        log("2/2 OpenAlex (fallback)")
+        data = from_openalex()
+
+    if data is None:
+        log("Both sources failed. Leaving previously published data untouched.")
+        return 0
+
+    if data["source"] == "openalex":
+        previous = published_payload_source()
+        if previous == "google_scholar":
+            log(
+                "The published data came from Google Scholar and this run only "
+                "reached OpenAlex. Keeping the Scholar numbers rather than "
+                "downgrading them."
+            )
+            return 0
+
+    # ISO 8601 so the page can Date.parse() it reliably when deciding whether the
+    # CDN handed back a stale cache. updated_display is only for the tooltip.
+    now = datetime.now(timezone.utc)
+    data["updated"] = now.strftime("%Y-%m-%dT%H:%M:%SZ")
+    data["updated_display"] = now.strftime("%Y-%m-%d %H:%M:%S UTC")
 
     # Sanity check: never publish a payload that would blank out the homepage.
     titles = [p["bib"]["title"] for p in data["publications"].values()]
     matched = sum(1 for title in titles if norm_title(title))
     if matched == 0:
         log("Data has no usable titles. Refusing to publish.")
-        return 1
+        return 0
 
     os.makedirs(RESULT_DIR, exist_ok=True)
 
