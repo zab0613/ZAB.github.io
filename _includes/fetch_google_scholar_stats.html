@@ -180,6 +180,11 @@
             }
         });
 
+        var badge = document.getElementById("scholar_badge");
+        if (badge) {
+        badge.textContent = data.citedby;
+        }
+
         var source = data.source === "openalex" ? "OpenAlex（Google Scholar 本次抓取失败时的兜底）"
                                                 : "Google Scholar";
 
