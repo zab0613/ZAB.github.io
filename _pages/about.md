@@ -28,7 +28,7 @@ Since June 2024, I have been a research intern at the **Research and Development
 <!-- TODO 可选：把你的导师名字加进来，例如
      advised by Prof. XXX, and previously worked with Prof. Yin Dai and Prof. Yueyang Teng at Northeastern University. -->
 
-My research interests include **generative models**, **federated learning**, **Token Communication**, and **multimodal learning**. I have published **20+ papers**. My total <a href='https://scholar.google.com/citations?user={{ site.google_scholar_id }}'>Google Scholar citations: <strong><span id='total_cit'>—</span></strong></a> are updated automatically every day. You can also view my Google Scholar citation badge <a href='https://scholar.google.com/citations?user={{ site.google_scholar_id }}'><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations&cacheSeconds=1800" alt="Google Scholar citations"></a>.
+My research interests include **Generative Models**, **Multimodal Learning**, **Token Communication**, and **Federated Learning**. I have published **20+ papers**. My total <a href='https://scholar.google.com/citations?user={{ site.google_scholar_id }}'>Google Scholar citations: <strong><span id='total_cit'>—</span></strong></a> are updated automatically every day. You can also view my Google Scholar citation badge <a href='https://scholar.google.com/citations?user={{ site.google_scholar_id }}'><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations&cacheSeconds=1800" alt="Google Scholar citations"></a>.
 
 I am always happy to discuss research and open to collaboration — feel free to reach out by email.
 
