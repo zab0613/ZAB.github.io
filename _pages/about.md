@@ -19,7 +19,9 @@ redirect_from:
 
 # 👋 About Me
 
-I am a Ph.D. student at the **State Key Laboratory of Natural and Biomimetic Drugs, Department of Electronic and Computer Engineering (ECE), School of Engineering, The Hong Kong University of Science and Technology (HKUST)**, Hong Kong, China. I graduated from Chu Kochen Honors College, Zhejiang University (浙江大学竺可桢学院) with a bachelor’s degree and from the Department of Computer Science and Technology, Zhejiang University (浙江大学计算机科学与技术学院) with a master’s degree, advised by Zhou Zhao (赵洲).
+I am currently a Ph.D. student in the **HKUST Coding Group**, [Department of Electronic and Computer Engineering (ECE)](https://ece.hkust.edu.hk/) at [The Hong Kong University of Science and Technology (HKUST)](https://hkust.edu.hk/), under the supervision of **Prof. Wai Ho MOW**.
+
+I graduated from the School of Control Science and Engineering at [Shandong University (SDU)](https://www.sdu.edu.cn/) in 2025, where I was a member of the **Smart System Group**, with my master's degree, supervised by **Prof. Shuaishuai Guo**.
 
 <!-- TODO 可选：把你的导师名字加进来，例如
      advised by Prof. XXX, and previously worked with Prof. Yin Dai and Prof. Yueyang Teng at Northeastern University. -->
