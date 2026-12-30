@@ -8,11 +8,11 @@
 # ---------------------------------------------------------------------------
 # 站点设置 —— 会用于浏览器标题、SEO 描述和侧边栏
 # ---------------------------------------------------------------------------
-title                    : "Ningfeng Que (阙宁峰)"
-description              : "Ph.D. Student at Peking University. Working on spatial transcriptomics, computational pathology and medical image analysis."
+title                    : "Anbang Zhang (阙宁峰)"
+description              : "Ph.D. Student at The Hong Kong University of Science and Technology."
 # 改成你自己的 GitHub 仓库（格式：用户名/仓库名）。
 # 这一步很关键：Google Scholar 引用数据的自动更新靠这个值拼接数据地址。
-repository               : "queningfeng/queningfeng.github.io"
+repository               : "zab0613/ZAB.github.io"
 
 # true  = 通过 jsDelivr CDN 读取引用数据（国内访问更快，推荐）
 # false = 直接读 raw.githubusercontent.com（CDN 缓存没刷新时可用）
