@@ -28,14 +28,7 @@ Since June 2024, I have been a research intern at the **Research and Development
 <!-- TODO 可选：把你的导师名字加进来，例如
      advised by Prof. XXX, and previously worked with Prof. Yin Dai and Prof. Yueyang Teng at Northeastern University. -->
 
-My research sits at the intersection of **spatial transcriptomics**, **computational pathology**, **virtual cell modelling** and **medical image analysis**. I build multimodal and generative models that recover the molecular and spatial information current spatial omics platforms cannot measure directly, and I care about making these models reliable enough for downstream biological discovery. Concretely, I work on:
-
-- **Spatial transcriptomics interpolation and enhancement** — reconstructing missing tissue sections, and coordinating molecular / spatial fidelity across platforms.
-- **Histology-aware spatial modelling** — using paired H&E images as an explicit anatomical constraint for cell–cell communication inference.
-- **Virtual cell perturbation prediction** — diffusion-based multimodal models of how single cells respond to genetic and chemical perturbation, the line of work opened by virtual-cell models such as STATE and UniPert.
-- **Cross-modal medical image analysis** — joint interpolation and segmentation, low-dose CT denoising, and medical image fusion.
-
-My research interests include **Generative Models**, **Federated Learning**, **Token Communication**, and **Multimodal Learning**. I have published **20+ papers**. My total <a href='https://scholar.google.com/citations?user={{ site.google_scholar_id }}'>Google Scholar citations: <strong><span id='total_cit'>—</span></strong></a> are updated automatically every day. You can also view my Google Scholar citation badge <a href='https://scholar.google.com/citations?user={{ site.google_scholar_id }}'><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations&cacheSeconds=1800" alt="Google Scholar citations"></a>.
+My research interests include **generative models**, **federated learning**, **Token Communication**, and **multimodal learning**. I have published **20+ papers**. My total <a href='https://scholar.google.com/citations?user={{ site.google_scholar_id }}'>Google Scholar citations: <strong><span id='total_cit'>—</span></strong></a> are updated automatically every day. You can also view my Google Scholar citation badge <a href='https://scholar.google.com/citations?user={{ site.google_scholar_id }}'><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations&cacheSeconds=1800" alt="Google Scholar citations"></a>.
 
 I am always happy to discuss research and open to collaboration — feel free to reach out by email.
 
