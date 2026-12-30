@@ -23,7 +23,7 @@ I am currently a Ph.D. student in the **HKUST Coding Group, [Department of Elect
 
 I graduated from **Smart System Group, the School of Control Science and Engineering at [Shandong University (SDU)](https://www.sdu.edu.cn/) (山东大学控制科学与工程学院)** in 2025, with my master's degree, supervised by [**Prof. Shuaishuai Guo (郭帅帅)**](https://faculty.sdu.edu.cn/guoshuaishuai1/zh_CN/index.htm).
 
-Since June 2024, I have been a research intern at the **Research and Development Center, [**Sony (China) Limited**](https://www.sony.com.cn/)**, under the supervision of **Dr. Haojin Li**.
+Since June 2024, I have been a research intern at the **Research and Development Center, [Sony (China) Limited](https://www.sony.com.cn/)**, under the supervision of **Dr. Haojin Li**.
 
 <!-- TODO 可选：把你的导师名字加进来，例如
      advised by Prof. XXX, and previously worked with Prof. Yin Dai and Prof. Yueyang Teng at Northeastern University. -->
