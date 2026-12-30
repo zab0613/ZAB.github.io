@@ -1,0 +1,91 @@
+{
+  "source": "openalex",
+  "name": "Ningfeng Que",
+  "citedby": 110,
+  "hindex": 4,
+  "i10index": 3,
+  "publications": {
+    "adfm.202527525": {
+      "bib": {
+        "title": "Advances in Hydrogel‐Based Electronic Skins: From Material Design to Multifunctional Applications",
+        "pub_year": "2025",
+        "citation": ""
+      },
+      "num_citations": 42
+    },
+    "j.compbiomed.2024.108463": {
+      "bib": {
+        "title": "DesTrans: A medical image fusion method based on Transformer and improved DenseNet",
+        "pub_year": "2024",
+        "citation": ""
+      },
+      "num_citations": 36
+    },
+    "arxiv.2605.16104": {
+      "bib": {
+        "title": "StateXDiff: Cell State-Contextualized Multimodal Diffusion for Single-Cell Perturbation Prediction",
+        "pub_year": "2026",
+        "citation": ""
+      },
+      "num_citations": 2
+    },
+    "arxiv.2608.09391": {
+      "bib": {
+        "title": "CoInS-Net: A Continuous Position-Aware Network for Joint Medical Image Interpolation and Segmentation",
+        "pub_year": "2026",
+        "citation": ""
+      },
+      "num_citations": 1
+    },
+    "ima.23161": {
+      "bib": {
+        "title": "VTCNet: A Feature Fusion DL Model Based on CNN and ViT for the Classification of Cervical Cells",
+        "pub_year": "2024",
+        "citation": ""
+      },
+      "num_citations": 19
+    },
+    "978-3-032-04927-8_5": {
+      "bib": {
+        "title": "Adaptive Spatial Transcriptomics Interpolation via Cross-modal Cross-slice Modeling",
+        "pub_year": "2025",
+        "citation": ""
+      },
+      "num_citations": 5
+    },
+    "adb19a": {
+      "bib": {
+        "title": "MLAR-UNet: LDCT image denoising based on U-Net with multiple lightweight attention-based modules and residual reinforcement",
+        "pub_year": "2025",
+        "citation": ""
+      },
+      "num_citations": 4
+    },
+    "2025.12.23.696267": {
+      "bib": {
+        "title": "Coordinated Enhancement of Molecular and Spatial Fidelity for Biological Inference in Spatial Transcriptomics",
+        "pub_year": "2025",
+        "citation": ""
+      },
+      "num_citations": 1
+    },
+    "2026.01.22.701166": {
+      "bib": {
+        "title": "Histology-aware Inference of Cell-cell Communication in Spatial Transcriptomics",
+        "pub_year": "2026",
+        "citation": ""
+      },
+      "num_citations": 0
+    },
+    "351": {
+      "bib": {
+        "title": "Multi-scale Context-Aware Networks Based on Fragment Association for Human Activity Recognition",
+        "pub_year": "2024",
+        "citation": ""
+      },
+      "num_citations": 7
+    }
+  },
+  "updated": "2026-12-30T14:37:10Z",
+  "updated_display": "2026-12-30 14:37:10 UTC"
+}
