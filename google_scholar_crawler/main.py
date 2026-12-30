@@ -325,7 +325,7 @@ def published_payload_source() -> str | None:
 #                 "downgrading them."
 #             )
 #             return 0
-    def main() -> int:
+def main() -> int:
     data = from_google_scholar()
 
     if data is None:
