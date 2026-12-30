@@ -3,7 +3,7 @@
 基于 [AcadHomepage](https://github.com/RayeRen/acad-homepage.github.io)（MIT 许可）定制的个人学术主页，
 部署在 GitHub Pages 上，**引用数由 GitHub Actions 每天自动更新**。
 
-线上地址（部署后）：<https://queningfeng.github.io>
+线上地址（部署后）：<https://ZAB.github.io>
 
 ---
 
