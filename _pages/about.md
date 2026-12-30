@@ -19,7 +19,7 @@ redirect_from:
 
 # 👋 About Me
 
-I am a Ph.D. student at the **State Key Laboratory of Natural and Biomimetic Drugs, Department of Biomedical Engineering, College of Future Technology, Peking University**, Beijing, China. Before joining PKU, I studied at the College of Medicine and Biological Information Engineering, **Northeastern University (China)**, Shenyang.
+I am a Ph.D. student at the **State Key Laboratory of Natural and Biomimetic Drugs, Department of Electronic and Computer Engineering (ECE), School of Engineering, The Hong Kong University of Science and Technology (HKUST)**, Hong Kong, China. I graduated from Chu Kochen Honors College, Zhejiang University (浙江大学竺可桢学院) with a bachelor’s degree and from the Department of Computer Science and Technology, Zhejiang University (浙江大学计算机科学与技术学院) with a master’s degree, advised by Zhou Zhao (赵洲).
 
 <!-- TODO 可选：把你的导师名字加进来，例如
      advised by Prof. XXX, and previously worked with Prof. Yin Dai and Prof. Yueyang Teng at Northeastern University. -->
