@@ -19,9 +19,9 @@ redirect_from:
 
 # 👋 About Me
 
-I am currently a Ph.D. student in the **HKUST Coding Group**, [Department of Electronic and Computer Engineering (ECE)](https://ece.hkust.edu.hk/) at [The Hong Kong University of Science and Technology (HKUST)](https://hkust.edu.hk/), under the supervision of **Prof. Wai Ho MOW**.
+I am currently a Ph.D. student in the **HKUST Coding Group**, [Department of Electronic and Computer Engineering (ECE)](https://ece.hkust.edu.hk/) at [The Hong Kong University of Science and Technology (HKUST)](https://hkust.edu.hk/), under the supervision of [**Prof. Wai Ho MOW**](https://researchportal.hkust.edu.hk/en/persons/wai-ho-mow/).
 
-I graduated from the School of Control Science and Engineering at [Shandong University (SDU)](https://www.sdu.edu.cn/) in 2025, where I was a member of the **Smart System Group**, with my master's degree, supervised by **Prof. Shuaishuai Guo**.
+I graduated from the School of Control Science and Engineering at [Shandong University (SDU)](https://www.sdu.edu.cn/) in 2025, where I was a member of the **Smart System Group**, with my master's degree, supervised by [**Prof. Shuaishuai Guo**](https://faculty.sdu.edu.cn/guoshuaishuai1/zh_CN/index.htm).
 
 <!-- TODO 可选：把你的导师名字加进来，例如
      advised by Prof. XXX, and previously worked with Prof. Yin Dai and Prof. Yueyang Teng at Northeastern University. -->
