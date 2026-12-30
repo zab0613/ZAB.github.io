@@ -29,7 +29,8 @@ Since June 2024, I have been a research intern at the **Research and Development
      advised by Prof. XXX, and previously worked with Prof. Yin Dai and Prof. Yueyang Teng at Northeastern University. -->
 
 <!-- My research interests include **Generative Models**, **Multimodal Learning**, **Token Communication**, and **Federated Learning**. I have published **20+ papers**. My total <a href='https://scholar.google.com/citations?user={{ site.google_scholar_id }}'>Google Scholar citations: <strong><span id='total_cit'>—</span></strong></a> are updated automatically every day. You can also view my Google Scholar citation badge <a href='https://scholar.google.com/citations?user={{ site.google_scholar_id }}'><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations&cacheSeconds=1800" alt="Google Scholar citations"></a>. -->
-My research interests include **Generative Models**, **Multimodal Learning**, **Token Communication**, and **Federated Learning**. I have published **20+ papers**. My total <a href="https://scholar.google.com/citations?user=GgnNtaMAAAAJ">Google Scholar citations: <strong><span id="total_cit">—</span></strong></a> are updated automatically every day.
+My research interests include **Generative Models**, **Multimodal Learning**, **Token Communication**, and **Federated Learning**. 
+<!-- My total <a href="https://scholar.google.com/citations?user=GgnNtaMAAAAJ">Google Scholar citations: <strong><span id="total_cit">—</span></strong></a> are updated automatically every day. -->
 
 <a href="https://scholar.google.com/citations?user=GgnNtaMAAAAJ"><span style="background:#555;color:white;padding:4px 8px;border-radius:4px 0 0 4px;">🎓 citations</span><span id="scholar_badge" style="background:#9cf;color:#333;padding:4px 8px;border-radius:0 4px 4px 0;">—</span></a>
 
