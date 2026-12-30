@@ -19,7 +19,7 @@ repository               : "zab0613/ZAB.github.io"
 google_scholar_stats_use_cdn : true
 
 # 谷歌学术作者 ID：你主页链接里 user= 后面那一串
-google_scholar_id        : "ZxrkoP4AAAAJ"
+google_scholar_id        : "GgnNtaMAAAAJ"
 
 # google analytics（可选）
 google_analytics_id      :  # get google_analytics_id from https://analytics.google.com/analytics/
@@ -39,8 +39,8 @@ author:
   location         : "1 University Road, Clear Water Bay, Sai Kung, Hong Kong"
   employer         : "HKUST Coding Group"
   pubmed           :
-  googlescholar    : "https://scholar.google.com/citations?user=ZxrkoP4AAAAJ"
-  email            : "2501112641@stu.pku.edu.cn"
+  googlescholar    : "https://scholar.google.com/citations?hl=en&user=GgnNtaMAAAAJ&view_op=list_works&sortby=pubdate"
+  email            : "azhangay@connect.ust.hk"
   researchgate     :
   uri              :
   bitbucket        :
@@ -49,15 +49,15 @@ author:
   flickr           :
   facebook         :
   foursquare       :
-  github           : "queningfeng"
+  github           : "https://github.com/zab0613"
   google_plus      :
   keybase          :
   instagram        :
   impactstory      :
   lastfm           :
   linkedin         :
-  dblp             : "https://dblp.org/search?q=Ningfeng+Que"
-  orcid            : "https://orcid.org/0009-0000-1790-1241"
+  dblp             : 
+  orcid            : "https://orcid.org/0009-0001-3544-5574"
   pinterest        :
   soundcloud       :
   stackoverflow    :
