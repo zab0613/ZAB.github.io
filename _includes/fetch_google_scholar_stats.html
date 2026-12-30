@@ -74,10 +74,18 @@
 
     var applied = null;
 
+    // function useIfNewer(candidate) {
+    //     if (!candidate) { return; }
+    //     applied = newerOf(applied, candidate);
+    //     applyData(applied);
+    // }
     function useIfNewer(candidate) {
-        if (!candidate) { return; }
-        applied = newerOf(applied, candidate);
-        applyData(applied);
+    if (!candidate) { return; }
+    if (candidate.source !== "google_scholar") { return; }
+    if (candidate.name !== "Anbang Zhang") { return; }
+
+    applied = newerOf(applied, candidate);
+    applyData(applied);
     }
 
     function load() {
