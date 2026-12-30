@@ -57,9 +57,9 @@ def _env_or(name: str, default: str) -> str:
     return (os.environ.get(name) or "").strip() or default
 
 
-SCHOLAR_ID = _env_or("GOOGLE_SCHOLAR_ID", "ZxrkoP4AAAAJ")
-ORCID = _env_or("ORCID", "0009-0000-1790-1241")
-MAILTO = _env_or("MAILTO", "queningfeng@stu.pku.edu.cn")
+SCHOLAR_ID = _env_or("GOOGLE_SCHOLAR_ID", "GgnNtaMAAAAJ")
+ORCID = _env_or("ORCID", "0009-0001-3544-5574")
+MAILTO = _env_or("MAILTO", "azhangay@connect.ust.hk")
 
 RESULT_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "results")
 
