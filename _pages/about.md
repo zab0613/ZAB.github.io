@@ -51,14 +51,14 @@ I am always happy to discuss research and open to collaboration — feel free to
 - *2025.10*: &nbsp;📄 [**SC-Diffusion: Parameter Generation for Task-Oriented Semantic Communication Systems via Conditional Diffusion Model**](https://doi.org/10.1109/TMLCN.2025.3618802) was published in **IEEE Transactions on Machine Learning in Communications and Networking (TMLCN)**.
 - *2025.09*: &nbsp;🎉 [**Securing Task-Oriented Semantic Communications: A Physical-Layer Solution**](https://doi.org/10.1109/PIMRC62392.2025.11274993) appeared in the **IEEE PIMRC 2025** proceedings.
 - *2025.06*: &nbsp;🎓 I earned my master's degree in Electronic Information from [**Shandong University**](https://www.sdu.edu.cn/), ranking **1st out of 119** in my cohort.
+- *2024.06*: &nbsp;💻 I joined the Research and Development Center at [**Sony (China) Limited**](https://www.sony.com.cn/) as a research intern under the supervision of **Dr. Haojin Li**.
 - *2025.03*: &nbsp;🎉 [**Agent in the Sky: Intelligent Multi-Agent Framework for Autonomous HAPS Coordination and Real-World Event Adaptation**](https://aaai2025-ai4wcn.webflow.io/) was featured at the **AAAI 2025 Workshop on Artificial Intelligence for Wireless Communications and Networking (AI4WCN)**.
 - *2025.03*: &nbsp;🎉 [**Few-Shot Adaptive Learning for Robust Task-Oriented Semantic Communication**](https://aaai2025-ai4wcn.webflow.io/) was featured at the **AAAI 2025 AI4WCN Workshop**.
 - *2025.01*: &nbsp;📄 [**Semantic Importance-Aware Communications With Semantic Correction Using Large Language Models**](https://doi.org/10.1109/TMLCN.2025.3530875) was published in **IEEE Transactions on Machine Learning in Communications and Networking (TMLCN)**.
-- *2024.12*: &nbsp;🏆 As a **National Scholarship** recipient, I shared my research experience at [a graduate student event at **Shandong University**](https://www.ygb.sdu.edu.cn/info/1091/18555.htm).
-- *2024.10*: &nbsp;📄 [**Learning Multi-Rate Task-Oriented Communications Over Symmetric Discrete Memoryless Channels**](https://doi.org/10.1109/LCOMM.2024.3450598) appeared in the October issue of **IEEE Communications Letters**. *(first author)*
-- *2024.06*: &nbsp;📄 [**On the Utility-Informativeness-Security Trade-Off in Discrete Task-Oriented Semantic Communication**](https://doi.org/10.1109/LCOMM.2024.3382838) appeared in the June issue of **IEEE Communications Letters**. *(first author)*
-- *2024.06*: &nbsp;💻 I joined the Research and Development Center at [**Sony (China) Limited**](https://www.sony.com.cn/) as a research intern under the supervision of **Dr. Haojin Li**.
-- *2023.07*: &nbsp;🎉 [**Private Federated Learning with Dynamic Power Control via Non-Coherent Over-the-Air Computation**](https://openreview.net/pdf?id=HmWUMNqSzi) was featured at the [**ICML 2023 Workshop on Federated Learning and Analytics in Practice**](https://fl-icml2023.github.io/). *(first author)*
+- *2024.12*: &nbsp;🏆 I get the **National Scholarship** at [**Shandong University**](https://www.ygb.sdu.edu.cn/info/1091/18555.htm).
+- *2024.10*: &nbsp;🎉 [**Learning Multi-Rate Task-Oriented Communications Over Symmetric Discrete Memoryless Channels**](https://doi.org/10.1109/LCOMM.2024.3450598) was accepted by **IEEE Communications Letters**.
+- *2024.06*: &nbsp;🎉 [**On the Utility-Informativeness-Security Trade-Off in Discrete Task-Oriented Semantic Communication**](https://doi.org/10.1109/LCOMM.2024.3382838) was accepted by **IEEE Communications Letters**. 
+- *2023.06*: &nbsp;🎉 [**Private Federated Learning with Dynamic Power Control via Non-Coherent Over-the-Air Computation**](https://openreview.net/pdf?id=HmWUMNqSzi) was accepted by **ICML 2023 Workshop on Federated Learning and Analytics in Practice**. 
 
 
 # 📝 Publications
