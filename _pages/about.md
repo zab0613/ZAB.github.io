@@ -36,16 +36,16 @@ My research interests include **Generative Models**, **Multimodal Learning**, **
 I am always happy to discuss research and open to collaboration — feel free to reach out by email.
 
 # 🔥 News
-- *2026*: &nbsp;🎉 Our paper **Unifying Detection and Adaptation in Task-Free Continual Learning** has been accepted at **EMNLP 2026**. *(co-first author)*
-- *2026*: &nbsp;🎉 Our paper [**Less Signals, More Understanding**](https://doi.org/10.1109/MWC.2026.3683850) has been published in **IEEE Wireless Communications**. *(first author)*
-- *2026*: &nbsp;🎉 Our paper on **Spectral Efficiency-Aware Codebook Design** has been published in **IEEE Transactions on Wireless Communications (TWC)**. *(first author)*
+- *2026.10*: &nbsp;🎉 Our paper [**Unifying Detection and Adaptation in Task-Free Continual Learning**](https://aclanthology.org/2026.findings-emnlp.721/) was published in **Findings of EMNLP 2026**. *(co-first author)*
 - *2026.09*: &nbsp;🎓 I started my Ph.D. at [**HKUST**](https://hkust.edu.hk/), supervised by [**Prof. Wai Ho MOW**](https://researchportal.hkust.edu.hk/en/persons/wai-ho-mow/).
-- *2026.08*: &nbsp;🎉 Our paper on **Multimodal UAV Beam Prediction** has been published in **IEEE Transactions on Vehicular Technology (TVT)**. *(corresponding author)*
-- *2026.03*: &nbsp;📄 Our paper on **Semantic-Enabled 6G Communication** has been published in **IEEE Network**.
+- *2026.08*: &nbsp;🎉 Our paper on [**Multimodal UAV Beam Prediction**](https://doi.org/10.1109/TVT.2026.3678249) was published in **IEEE Transactions on Vehicular Technology (TVT)**. *(corresponding author)*
+- *2026.05*: &nbsp;🎉 Our paper [**Less Signals, More Understanding**](https://doi.org/10.1109/MWC.2026.3683850) was published online in **IEEE Wireless Communications**. *(first author)*
+- *2026.04*: &nbsp;🎉 Our paper [**Spectral Efficiency-Aware Codebook Design for Task-Oriented Semantic Communications**](https://doi.org/10.1109/TWC.2026.3677460) was published in **IEEE Transactions on Wireless Communications (TWC)**. *(first author)*
+- *2026.03*: &nbsp;📄 Our paper [**Semantic-Enabled 6G Communication**](https://doi.org/10.1109/MNET.2025.3547760) was published in **IEEE Network**.
 - *2025.06*: &nbsp;🎓 I received my master's degree from [**Shandong University**](https://www.sdu.edu.cn/), ranking **1st out of 119** students.
-- *2025*: &nbsp;🎉 Two papers were published at the **AAAI 2025 Workshop on AI for Wireless Communications and Networking (AI4WCN)**.
-- *2024*: &nbsp;🏆 I received the **National Scholarship**.
-- *2024.06*: &nbsp;💻 I joined the **Research and Development Center, [Sony (China) Limited](https://www.sony.com.cn/)**, as a research intern.
+- *2025.03*: &nbsp;🎉 Two of our papers were featured at the [**AAAI 2025 Workshop on Artificial Intelligence for Wireless Communications and Networking (AI4WCN)**](https://aaai2025-ai4wcn.webflow.io/).
+- *2024.12*: &nbsp;🏆 As a **National Scholarship** recipient, I was invited to share my research experience at [**Shandong University**](https://www.ygb.sdu.edu.cn/info/1091/18555.htm).
+- *2024.06*: &nbsp;💻 I joined the Research and Development Center at [**Sony (China) Limited**](https://www.sony.com.cn/) as a research intern under the supervision of **Dr. Haojin Li**.
 
 # 📝 Publications
 
