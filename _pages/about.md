@@ -36,16 +36,16 @@ My research interests include **Generative Models**, **Multimodal Learning**, **
 I am always happy to discuss research and open to collaboration — feel free to reach out by email.
 
 # 🔥 News
-- *2026.10*: &nbsp;🎉 **OncoRelay3D**, a foundation-model-assisted framework that reconstructs 3D tumour cell-expression fields for mechanism-aware directed cell–cell communication, is accepted to **MICCAI 2026**.
-- *2026.10*: &nbsp;🎉 **Coordinated Enhancement of Molecular and Spatial Fidelity for Biological Inference in Spatial Transcriptomics** is released on bioRxiv (v3).
-- *2026.10*: &nbsp;📄 **Histology-aware Inference of Cell-cell Communication in Spatial Transcriptomics** is released on bioRxiv (v3).
-- *2026.08*: &nbsp;🎉 **CoInS-Net**, a continuous position-aware network for joint medical image interpolation and segmentation, is released on arXiv. *(co-first author)*
-- *2026.05*: &nbsp;🎉 **StateXDiff**, a cell state-contextualized multimodal diffusion model for single-cell perturbation prediction, is released on arXiv. *(co-first author)*
-- *2025.12*: &nbsp;📄 Our multimodal generative foundation model for cross-platform spatial transcriptomics enhancement is released on bioRxiv. *(co-first author)*
-- *2025.12*: &nbsp;📄 Our review on hydrogel-based electronic skins is published in *Advanced Functional Materials*.
-- *2025.06*: &nbsp;🎉 **C2-STi** is **early accepted** to **MICCAI 2025** — the first attempt at interpolating missing spatial transcriptomics slices at arbitrary intermediate positions.
-- *2025.05*: &nbsp;📄 **C2-STi** preprint is available on arXiv ([2505.10729](https://arxiv.org/abs/2505.10729)).
-- *2025.02*: &nbsp;📄 **MLAR-UNet** is published in *Physics in Medicine & Biology*. *(co-first author)*
+- *2026*: &nbsp;🎉 Our paper **Unifying Detection and Adaptation in Task-Free Continual Learning** has been accepted at **EMNLP 2026**. *(co-first author)*
+- *2026*: &nbsp;🎉 Our paper [**Less Signals, More Understanding**](https://doi.org/10.1109/MWC.2026.3683850) has been published in **IEEE Wireless Communications**. *(first author)*
+- *2026*: &nbsp;🎉 Our paper on **Spectral Efficiency-Aware Codebook Design** has been published in **IEEE Transactions on Wireless Communications (TWC)**. *(first author)*
+- *2026.09*: &nbsp;🎓 I started my Ph.D. at [**HKUST**](https://hkust.edu.hk/), supervised by [**Prof. Wai Ho MOW**](https://researchportal.hkust.edu.hk/en/persons/wai-ho-mow/).
+- *2026.08*: &nbsp;🎉 Our paper on **Multimodal UAV Beam Prediction** has been published in **IEEE Transactions on Vehicular Technology (TVT)**. *(corresponding author)*
+- *2026.03*: &nbsp;📄 Our paper on **Semantic-Enabled 6G Communication** has been published in **IEEE Network**.
+- *2025.06*: &nbsp;🎓 I received my master's degree from [**Shandong University**](https://www.sdu.edu.cn/), ranking **1st out of 119** students.
+- *2025*: &nbsp;🎉 Two papers were published at the **AAAI 2025 Workshop on AI for Wireless Communications and Networking (AI4WCN)**.
+- *2024*: &nbsp;🏆 I received the **National Scholarship**.
+- *2024.06*: &nbsp;💻 I joined the **Research and Development Center, [Sony (China) Limited](https://www.sony.com.cn/)**, as a research intern.
 
 # 📝 Publications
 
